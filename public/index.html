@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#F5F1E8" />
+  <meta
+    name="description"
+    content="Explore more sustainable product ideas with Eco Ella, your sustainable product design assistant."
+  />
+  <title>Eco Ella — Sustainable Product Design Assistant</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Eco Ella home">
+        <span class="brand-mark" aria-hidden="true">E</span>
+        <span class="brand-name">eco ella</span>
+      </a>
+      <span class="header-label">Creative Product Design</span>
+    </header>
+
+    <section class="intro-panel" aria-labelledby="introTitle">
+      <div class="intro-copy">
+        <p class="eyebrow">A thoughtful design companion</p>
+        <h1 id="introTitle">Good ideas can be kinder to the planet.</h1>
+        <p>
+          Explore ways to choose better materials, reduce waste, and design
+          products that last.
+        </p>
+      </div>
+      <div class="motto-card">
+        <span class="motto-label">Eco Ella's motto</span>
+        <strong id="personaMotto">Design better. Waste less.</strong>
+        <span class="motto-leaf" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <section class="persona-card" aria-labelledby="persona-name">
+      <div class="portrait-frame">
+        <img id="personaPortrait" class="persona-portrait" alt="" />
+      </div>
+      <div class="persona-details">
+        <div class="persona-heading">
+          <div>
+            <p class="eyebrow">Meet your design companion</p>
+            <h2 id="persona-name">Loading Eco Ella...</h2>
+            <p class="persona-meta" id="personaMeta"></p>
+          </div>
+          <div class="status" id="personaStatus">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="statusText">Loading...</span>
+          </div>
+        </div>
+        <p class="persona-summary" id="personaSummary"></p>
+      </div>
+    </section>
+
+    <div class="workspace-grid">
+      <section class="chat-card" aria-labelledby="chatTitle">
+        <div class="chat-heading">
+          <div>
+            <p class="eyebrow">Ask, explore, improve</p>
+            <h2 id="chatTitle">Design conversation</h2>
+          </div>
+          <span class="live-label"><span aria-hidden="true"></span> Ready when you are</span>
+        </div>
+
+        <div class="conversation" id="conversation" aria-live="polite">
+          <article class="message-row persona-message-row">
+            <img id="initialAvatar" class="message-avatar" alt="" />
+            <div class="message-block">
+              <span class="message-author" id="initialAuthor">Eco Ella</span>
+              <div class="message-bubble persona-bubble" id="initialMessage">
+                Welcome! Share a product idea or choose an example to explore
+                how it could be more sustainable.
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <form class="composer" id="chatForm">
+          <label class="sr-only" for="promptInput">Ask Eco Ella a question</label>
+          <textarea
+            id="promptInput"
+            name="prompt"
+            rows="1"
+            placeholder="Describe a product idea or ask a question..."
+            autocomplete="off"
+          ></textarea>
+          <button id="sendButton" type="submit">Send message</button>
+        </form>
+        <p class="composer-hint">Press Enter to send · Shift + Enter for a new line</p>
+      </section>
+
+      <aside class="guide-column" aria-label="Eco design review guide">
+        <section class="review-card" aria-labelledby="reviewTitle">
+          <p class="eyebrow">A practical framework</p>
+          <h2 id="reviewTitle">Eco Design Review</h2>
+          <p class="review-intro">
+            Explore a product idea through four useful design lenses.
+          </p>
+          <ol class="review-list" id="reviewCategories"></ol>
+          <p class="evidence-note">
+            Recommendations depend on the product details. Eco Ella will be
+            clear when information is uncertain.
+          </p>
+        </section>
+
+        <section class="examples-card" aria-labelledby="examplesTitle">
+          <p class="eyebrow">Not sure where to start?</p>
+          <h2 id="examplesTitle">Try an example</h2>
+          <p class="examples-intro">Choose a prompt to send it to Eco Ella.</p>
+          <div class="example-list">
+            <button
+              class="example-button"
+              type="button"
+              data-example-prompt="Review a reusable lunch container idea. I want it to be lightweight, durable, and easy to clean."
+            >
+              Review a reusable lunch container
+              <span aria-hidden="true">↗</span>
+            </button>
+            <button
+              class="example-button"
+              type="button"
+              data-example-prompt="I am designing a desk lamp. Please give me a full Eco Design Review across all four categories, with extra attention to material and repairability choices."
+            >
+              Improve a desk lamp design
+              <span aria-hidden="true">↗</span>
+            </button>
+            <button
+              class="example-button"
+              type="button"
+              data-example-prompt="Please give an Eco Design Review of a takeaway coffee cup idea across all four categories, including practical ways to reduce waste and improve its end of life."
+            >
+              Rethink a takeaway coffee cup
+              <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
